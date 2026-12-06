@@ -1707,8 +1707,8 @@
 			mfc_qos_variant_2 {		/* Enc table */
 				thrd_mb = <108000>;
 				freq_mfc = <0>;
-				freq_int = <200000>;
-				freq_mif = <559000>;
+				freq_int = <334000>;
+				freq_mif = <667000>;
 				freq_cpu = <0>;
 				freq_kfc = <0>;
 				has_enc_table = <0>;
@@ -1716,8 +1716,8 @@
 			mfc_qos_variant_3 {
 				thrd_mb = <108000>;
 				freq_mfc = <0>;
-				freq_int = <160000>;
-				freq_mif = <416000>;
+				freq_int = <400000>;
+				freq_mif = <825000>;
 				freq_cpu = <0>;
 				freq_kfc = <0>;
 				has_enc_table = <1>;
